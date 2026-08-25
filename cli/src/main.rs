@@ -16,7 +16,7 @@ struct Args {
     #[command(subcommand)]
     command: Commands,
     /// Used to configure behaviour and expected paths based on the source language of the circuit.
-    #[arg(short, long, default_value = "Chisel",)]
+    #[arg(short, long, default_value = "chisel",)]
     language: LanguageMode,
 }
 

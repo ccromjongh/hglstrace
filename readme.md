@@ -230,7 +230,7 @@ The functionality of SigTrail has been demonstrated on [this version ChiselWatt]
 
 If you want to refer to this work, please refer to the following publication:
 
-J. Brand, C. Cromjongh, H.P. Hofstee, Z. Al-Ars, "SigTrail: Typed Behavioral Debugging in Chisel Through Signal Dependency Tracing", IEEE Nordic Circuits and Systems Conference, 2025
+J. Brand, C. Cromjongh, H.P. Hofstee, Z. Al-Ars, "ChiselTrace: Typed Behavioral Debugging in Chisel Through Signal Dependency Tracing", IEEE Nordic Circuits and Systems Conference, 2025
 
 ## License
 

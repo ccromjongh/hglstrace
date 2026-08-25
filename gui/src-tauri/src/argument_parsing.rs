@@ -52,7 +52,7 @@ pub struct Args {
     pub hier_grouping: Option<bool>,
 
     /// Used to configure behaviour and expected paths based on the source language of the circuit.
-    #[arg(short, long, default_value = "Chisel",)]
+    #[arg(short, long, default_value = "chisel",)]
     pub language: LanguageMode,
 }
 
